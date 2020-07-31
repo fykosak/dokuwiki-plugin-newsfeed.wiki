@@ -2,11 +2,6 @@
 
 [Oficialna dokumentácia bude pribúdať tu.](https://www.dokuwiki.org/plugin:fksnewsfeed)
 
-[[spolecne:dokuwiki:pluginy:fksnewsfeed:prechod|prechod medzi verziami]]
-
-[[spolecne:dokuwiki:pluginy:fksnewsfeed:old|Stará doc]]
-
-[[spolecne:dokuwiki:pluginy:fksnewsfeed:nove_poradie|Usecase a diskusia o novom poradí noviniek]]
 
 ## Ako pracovať s novými aktualitami
 
